@@ -1,16 +1,24 @@
-## Hi there 👋
+# Hi, I'm Blessing 👋
 
-<!--
-**blessingmangenariyad-beep/blessingmangenariyad-beep** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 B.Sc Data Science & Big Data Analytics student  
+📊 Aspiring Data Scientist | Data Analyst  
+🐍 Python | Machine Learning | EDA | SQL
 
-Here are some ideas to get you started:
+## 👨‍💻 About Me
+I am a Data Science undergraduate with hands-on experience in data cleaning, exploratory data analysis, and machine learning. I enjoy working with real-world datasets and transforming data into actionable insights.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🛠 Skills & Tools
+- Python (Pandas, NumPy)
+- Data Analysis & EDA
+- Machine Learning (Scikit-learn)
+- Data Visualization (Matplotlib, Seaborn)
+- SQL | Jupyter Notebook
+
+## 📂 Projects
+- **HR Analytics: Employee Attrition Prediction**
+  - EDA, data preprocessing, ML models (Logistic Regression, XGBoost)
+- **EDA on Public Dataset**
+  - Data cleaning, statistical analysis, visualization
+
+## 📫 Connect with Me
+- LinkedIn: https://linkedin.com/in/yourusername
